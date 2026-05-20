@@ -18,6 +18,6 @@ I am a Computer Engineering student specializing in full-stack web development a
 
 ### 📊 GitHub Activity
 
-![Komal's Activity Radar](https://github-readme-stats.vercel.app/api?username=nulllkomalll&show_icons=true&theme=dark&include_all_commits=true)
+![Komal's Activity Radar](https://metrics.lecoq.io/nulllkomalll?plugin.habits=true&plugin.habits.charts=true&config.badges=false&config.notable=false&repositories=false&metadata=false&introduction=false&lines=false)
 
 ---
